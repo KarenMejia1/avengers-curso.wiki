@@ -3,4 +3,4 @@
 Curso que estoy haciendo de Git + Github
 
 Instalaciones aqui 
-[Instalaciones aquí](Instalacioned)
+[Instalaciones aquí](Instalaciones)
